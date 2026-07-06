@@ -47,7 +47,7 @@ Retail-Sales-Analytics/
 │
 ├── README.md
 ├── requirements.txt
-└── .gitignore
+└── .gitignore.
 ## Data Cleaning
 
 The following data cleaning steps were performed:
